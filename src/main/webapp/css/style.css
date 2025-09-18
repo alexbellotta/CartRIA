@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@100;300;400;500;700;900&display=swap');
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  
+}
+
+body{
+	font-family: 'Roboto', sans-serif;
+}
+
+/*************************NAVIGATION**************************/
+.navbar{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    row-gap: 10px;
+    background-color: #4A4E67;
+    padding: 0;
+    height: 3.5rem;
+}
+
+.navbar a{
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    border: 1px solid white;
+    cursor:pointer;
+}
+
+.navbar button {
+    margin-left: auto;
+    margin-right: 16px;
+    margin-top: 14px;
+    margin-bottom: 14px;
+}
+
+.searchForm form input{
+	width: 200px;
+    height: 28px;
+	border-radius:30px;
+	padding: 15px;
+	border-style: none;
+	margin-left: 20px;
+}
+
+#btnLogout{
+	color: white;
+	border-radius: 5px;
+	background-color: #f08804;
+	width: 80px;
+	height: 35px;
+	border-style: none;
+}
+
+#btnLogout:hover{
+	background-color: #f00404
+}
+
+/*************************END NAVIGATION**********************/
+
+.custom-page-messages{
+	margin-left: 20px;
+	margin-top: 20px;
+}
+
+.details-image{
+	width: 230px;
+	height: 230px;
+	margin-top: 20px;
+	margin-bottom: 20px;
+}
+
+.details-titles{
+	margin-top: 10px;
+	margin-bottom: 10px;
+}
+
+li{
+	list-style-type: none;
+}
+
+.input-quantity{
+	width: 100px;
+    height: 28px;
+	border-radius:30px;
+	padding: 15px;
+	border-style: none;
+	margin-right: 10px;
+	text-align:center;
+}
+
+.add-button{
+	color: white;
+	border-radius: 5px;
+	background-color: #6f61ff;
+	width: 80px;
+	height: 35px;
+	border-style: none;
+	margin-left: 15px;
+}
+
+.add-button:hover{
+	background-color: #282263;
+}
+
+.order-heading button{
+	color: white;
+	border-radius: 5px;
+	background-color: #6f61ff;
+	width: 80px;
+	height: 35px;
+	border-style: none;
+}
+
+.order-heading button:hover{
+	background-color: #282263;
+}
+
+.order-detail-text{
+	margin-bottom: 10px;
+}
+
+.details-image-cart{
+	width: 150px;
+	height: 150px;
+}
+
+
+td, th {
+    text-align: left;
+    padding: 8px;
+}
+
+.column{
+    float: left;
+    width: 50%;
+    padding:10px;
+}
+
+.row:after{
+    content: "";
+    display: table;
+    clear: both;
+}
+
+.listview-row-title, .listview-row-title:focus, .listview-row-title:active{
+    border: none;
+    background:none;
+    outline: none;
+    cursor: pointer;
+    font-size: medium;
+}
+
+
+.listview {
+    list-style-type: none;
+    border-radius: 5px;
+    margin: 10px;
+    padding: 5px;
+}
+
+.listview-row {
+    padding: 14px 16px;
+    margin: 20px;
+    border-radius: 5px;
+    background-color: lightblue;
+}
+
+.order-heading {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.order-table th, .order-heading td{
+    width: 25%;
+}
+
+fieldset{
+    border: none;
+    margin: none;
+    padding: none;
+    padding-block-start: 0em;
+    padding-inline-start: 0em;
+    padding-inline-end: 0em;
+    padding-block-end: 0.625em;
+}
+
+/*************************CARDS***************************/
+.card-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    align-content: center;
+    margin-top:30px;
+}
+
+.card {
+	width: 250px;
+	height: 300px;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background-color: #fff;
+    box-shadow: 0 15px 25px rgba(0,0,0,.6);
+    border-radius: .25rem;
+    padding: 1px;
+}
+
+.card-img-top {
+    width: 230px;
+	height: 230px;
+	margin: auto;
+	border-bottom: 1px solid black;
+}
+
+.card-body {
+    width: 250px;
+	height: 50px;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	padding-top: 10px;
+	font-weight: bold;
+}
+
+.card-title {
+    margin-bottom: .75rem;
+}
+
+
+.card-text {
+    margin-top: 0;
+    margin-bottom: 1rem;
+}
+/*************************END CARDS************************/
+
+.modal-content {
+    display: none;
+    background-color: #fefefe;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 30%;
+    height: auto;
+    position: absolute;
+}
